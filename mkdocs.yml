@@ -10,6 +10,13 @@ theme:
   font:
     text: Arial
     code: Roboto Mono
+  features:
+    - navigation.instant
+    - navigation.top
+
+  plugins:
+    - search
+    - glightbox  
 
 extra_css:
   - Stylesheets/extra.css
@@ -21,3 +28,6 @@ nav:
 markdown_extensions:
   - md_in_html
   - attr_list
+  - admonition
+  - pymdownx.details
+  - pymdownx.superfences
