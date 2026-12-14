@@ -30,7 +30,7 @@ Une fois connecté, vous vous retrouverez sur le tableau de bord, qui représent
 
   
   <ul>Lorsque vous avez créé un roadtrip, celui-ci est découpé en journée. Chacune de vos journées est ponctuée par des étapes et un hébergement pour la nuit. Vous pouvez donc sur cette page ajouter un hébergement sans avoir à y aller avec le menu burger. Vous pouvez aussi ajouter des étapes (ex: aller voir mamie…) avec un nom, une localisation, un commentaire et lui affecter sa journée.</ul>
-  <img src="../img/journée.png" alt="Page Mes road trips, encore vide" width="600">
+  <img src="img/journée.png" alt="page journée" width="600">
 
 </details>
 </ul>
