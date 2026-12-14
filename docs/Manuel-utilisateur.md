@@ -14,14 +14,14 @@ La page qui s’affiche vous propose plusieurs champs à remplir:
 Une fois connecté, vous vous retrouverez sur le tableau de bord, qui représente votre page principale. Lors de votre première connexion, cette page n’affiche qu’un bouton. En haut à gauche vous trouverez un menu Burger ≡ qui vous permettra d'accéder aux autres fonctionnalité de l’application. 
 
 
-<details>
+<details markdown="1">
   <summary><strong>Mes road Trip</strong></summary>
   
   <ul>Cette page vous permet d’enregistrer vos roadtrip. Vous pouvez en ajouter en cliquant sur le bouton rouge <strong>Créer un road trip</strong>. Dedans, vous pouvez lui donner un nom ainsi qu’une date de début et de fin. Une fois enregistré, la page des road trip vous l'affiche et vous pourrez donc interagir avec pour le modifier ou le supprimer. Si vous cliquez sur votre roadtrip, la page vous affichera les jours de votre roadtrip avec les étapes et l’hébergement lié au jour. </ul>
-  ![Photo](../img/roadTrip_vide.png)
+  <img src="../img/roadTrip_vide.png" alt="Page Mes road trips" width="600">
 
 <ul>
-<details>
+<details markdown="1">
   <summary><strong>Page étapes de la journée</strong></summary>
 
   &emsp;&emsp;Accessibilité :<br>
@@ -30,19 +30,19 @@ Une fois connecté, vous vous retrouverez sur le tableau de bord, qui représent
 
   
   <ul>Lorsque vous avez créé un roadtrip, celui-ci est découpé en journée. Chacune de vos journées est ponctuée par des étapes et un hébergement pour la nuit. Vous pouvez donc sur cette page ajouter un hébergement sans avoir à y aller avec le menu burger. Vous pouvez aussi ajouter des étapes (ex: aller voir mamie…) avec un nom, une localisation, un commentaire et lui affecter sa journée.</ul>
-  ![Photo](../img/journée.png)
+  <img src="../img/journée.png" alt="Page Mes road trips, encore vide" width="600">
 
 </details>
 </ul>
 </details>
 
-<details>
+<details markdown="1">
   <summary><strong>Mes réservations</strong></summary>
 
   <ul>Cette page vous permet d’enregistrer vos hébergements. SI vous avez déjà enregistré un hébergement, vous pouvez interagir avec pour le modifier ou le supprimer. Si vous voulez en ajouter, cliquez sur le bouton pour arriver sur la page d’enregistrement.</ul>
 
 <ul>
-<details>
+<details markdown="1">
   <summary><strong>Page d’enregistrement des hébergement</strong></summary>
 
   &emsp;&emsp;Accessibilité :<br>
@@ -56,7 +56,7 @@ Une fois connecté, vous vous retrouverez sur le tableau de bord, qui représent
 </ul>
 </details>
 
-<details>
+<details markdown="1">
   <summary><strong>Tableaux de bord</strong></summary>
 
   <ul>Cette page vous permet d'accéder facilement à votre roadtrip en cours. Il vous affiche chaque jour avec ses différentes activités, il vous permet aussi d'accéder rapidement aux détails de chaque étape qui constitue votre journée. <br>
@@ -68,13 +68,13 @@ Une fois connecté, vous vous retrouverez sur le tableau de bord, qui représent
   En dessous, vous pouvez voir le programme du jour, avec le bouton y aller qui à la même fonctionnalité que <strong>Naviguer</strong>. La flèche <strong>v</strong>  vous permet d’afficher les commentaires (la zone est modifiable)</ul>
 </details>
 
-<details>
+<details markdown="1">
   <summary><strong>Budget</strong></summary>
 
   <ul>Cette page vous permet de visualiser le budget et les dépenses du roadTrip. Les dépenses sont calculés automatiquement selon le prix renseigné pour les hébergement, activité ou autre. La page vous affiche les prix par catégorie et vous montre visuelemtent le total payé et ce qu'il reste à payer. Vous avez aussi la possibilité d'ajouter des dépenses autre que celle des hébergement ou des activités.</ul>
 </details>
 
-<details>
+<details markdown="1">
   <summary><strong>Mon compte</strong></summary>
 
   <ul>Vous permet de gérer votre compte et de vous déconnecter de l'application. Vous pourrez ajouter une photo, changer votre pseudo, votre email ainsi que votre mot de passe. Bien évidemment, vous pourrez aussi supprimer votre compte utilisateur si vous ne le voulez plus.</ul>
