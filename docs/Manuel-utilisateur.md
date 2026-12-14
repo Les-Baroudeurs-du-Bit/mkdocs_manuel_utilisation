@@ -18,7 +18,7 @@ Une fois connecté, vous vous retrouverez sur le tableau de bord, qui représent
   <summary><strong>Mes road Trip</strong></summary>
   
   <ul>Cette page vous permet d’enregistrer vos roadtrip. Vous pouvez en ajouter en cliquant sur le bouton rouge <strong>Créer un road trip</strong>. Dedans, vous pouvez lui donner un nom ainsi qu’une date de début et de fin. Une fois enregistré, la page des road trip vous l'affiche et vous pourrez donc interagir avec pour le modifier ou le supprimer. Si vous cliquez sur votre roadtrip, la page vous affichera les jours de votre roadtrip avec les étapes et l’hébergement lié au jour. </ul>
-  ![Photo](../img/roadTrip_vide.png.jpg)
+  ![Photo](../img/roadTrip_vide.png)
 
 <ul>
 <details>
@@ -30,6 +30,7 @@ Une fois connecté, vous vous retrouverez sur le tableau de bord, qui représent
 
   
   <ul>Lorsque vous avez créé un roadtrip, celui-ci est découpé en journée. Chacune de vos journées est ponctuée par des étapes et un hébergement pour la nuit. Vous pouvez donc sur cette page ajouter un hébergement sans avoir à y aller avec le menu burger. Vous pouvez aussi ajouter des étapes (ex: aller voir mamie…) avec un nom, une localisation, un commentaire et lui affecter sa journée.</ul>
+  ![Photo](../img/journée.png)
 
 </details>
 </ul>
