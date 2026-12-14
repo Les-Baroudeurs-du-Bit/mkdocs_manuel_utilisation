@@ -18,7 +18,7 @@ Une fois connecté, vous vous retrouverez sur le tableau de bord, qui représent
   <summary><strong>Mes road Trip</strong></summary>
   
   <ul>Cette page vous permet d’enregistrer vos roadtrip. Vous pouvez en ajouter en cliquant sur le bouton rouge <strong>Créer un road trip</strong>. Dedans, vous pouvez lui donner un nom ainsi qu’une date de début et de fin. Une fois enregistré, la page des road trip vous l'affiche et vous pourrez donc interagir avec pour le modifier ou le supprimer. Si vous cliquez sur votre roadtrip, la page vous affichera les jours de votre roadtrip avec les étapes et l’hébergement lié au jour. </ul>
-  <img src="img/roadTrip_vide.png" alt="Page Mes road trips" width="600">
+  <img src="../img/roadTrip_vide.png" alt="Page Mes road trips" width="600">
 
 <ul>
 <details markdown="1">
@@ -30,7 +30,7 @@ Une fois connecté, vous vous retrouverez sur le tableau de bord, qui représent
 
   
   <ul>Lorsque vous avez créé un roadtrip, celui-ci est découpé en journée. Chacune de vos journées est ponctuée par des étapes et un hébergement pour la nuit. Vous pouvez donc sur cette page ajouter un hébergement sans avoir à y aller avec le menu burger. Vous pouvez aussi ajouter des étapes (ex: aller voir mamie…) avec un nom, une localisation, un commentaire et lui affecter sa journée.</ul>
-  <img src="img/journee.png" alt="page journée" width="600">
+  <img src="../img/journee.png" alt="page journée" width="600">
 
 </details>
 </ul>
@@ -40,7 +40,7 @@ Une fois connecté, vous vous retrouverez sur le tableau de bord, qui représent
   <summary><strong>Mes réservations</strong></summary>
 
   <ul>Cette page vous permet d’enregistrer vos hébergements. SI vous avez déjà enregistré un hébergement, vous pouvez interagir avec pour le modifier ou le supprimer. Si vous voulez en ajouter, cliquez sur le bouton pour arriver sur la page d’enregistrement.</ul>
-  <img src="img/page_hebergement.png" alt="page hebergement" width="600">
+  <img src="../img/page_hebergement.png" alt="page hebergement" width="600">
 
 <ul>
 <details markdown="1">
@@ -52,7 +52,7 @@ Une fois connecté, vous vous retrouverez sur le tableau de bord, qui représent
 
   
   <ul>La page d’enregistrement vous permet d’ajouter le nom de l'hôtel, son adresse, la date d’arrivée liée avec le nombre de nuit (qui vous permet de calculer la date de départ automatiquement). Vous pouvez ajouter une heure d’arrivée si vous en avez une, le numéro de téléphone de l'hôtel ou encore des documents en lien avec la réservation. La dernière case vous permet d’afficher visuellement si votre hébergement à été payé ou non, pour vous permettre de savoir rapidement. </ul>
-  <img src="img/hebergement.png" alt="page enregistrement hebergement" width="600">
+  <img src="../img/hebergement.png" alt="page enregistrement hebergement" width="600">
 
 </details>
 </ul>
@@ -68,14 +68,14 @@ Une fois connecté, vous vous retrouverez sur le tableau de bord, qui représent
   Le bouton <strong>Voir le détail de l’étape</strong> est explicite, il permet d'accéder aux détails de l'étape et permet aussi de modifier le commentaire en lien avec cette étape. <br>
   
   En dessous, vous pouvez voir le programme du jour, avec le bouton y aller qui à la même fonctionnalité que <strong>Naviguer</strong>. La flèche <strong>v</strong>  vous permet d’afficher les commentaires (la zone est modifiable)</ul>
-  <img src="img/dashboard.png" alt="page dashboard" width="600">
+  <img src="../img/dashboard.png" alt="page dashboard" width="600">
 </details>
 
 <details markdown="1">
   <summary><strong>Budget</strong></summary>
 
   <ul>Cette page vous permet de visualiser le budget et les dépenses du roadTrip. Les dépenses sont calculés automatiquement selon le prix renseigné pour les hébergement, activité ou autre. La page vous affiche les prix par catégorie et vous montre visuelemtent le total payé et ce qu'il reste à payer. Vous avez aussi la possibilité d'ajouter des dépenses autre que celle des hébergement ou des activités.</ul>
-  <img src="img/budget.png" alt="page budget" width="600">
+  <img src="../img/budget.png" alt="page budget" width="600">
 </details>
 
 <details markdown="1">
