@@ -44,11 +44,6 @@
   background-color: var(--md-primary-fg-color--dark);
 }
 
-.md-typeset details > :not(summary) {
-  padding-right: 1rem;
-  padding-left: 1rem;
-}
-
 /* Supprimer l'icône bleue devant le titre */
 .md-typeset details > summary::before {
   display: none;
