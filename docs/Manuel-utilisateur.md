@@ -18,6 +18,7 @@ Une fois connecté, vous vous retrouverez sur le tableau de bord, qui représent
   <summary><strong>Mes road Trip</strong></summary>
   
   <ul>Cette page vous permet d’enregistrer vos roadtrip. Vous pouvez en ajouter en cliquant sur le bouton rouge <strong>Créer un road trip</strong>. Dedans, vous pouvez lui donner un nom ainsi qu’une date de début et de fin. Une fois enregistré, la page des road trip vous l'affiche et vous pourrez donc interagir avec pour le modifier ou le supprimer. Si vous cliquez sur votre roadtrip, la page vous affichera les jours de votre roadtrip avec les étapes et l’hébergement lié au jour. </ul>
+  ![Photo](../img/roadTrip_vide.png.jpg)
 
 <ul>
 <details>
@@ -64,6 +65,12 @@ Une fois connecté, vous vous retrouverez sur le tableau de bord, qui représent
   Le bouton <strong>Voir le détail de l’étape</strong> est explicite, il permet d'accéder aux détails de l'étape et permet aussi de modifier le commentaire en lien avec cette étape. <br>
   
   En dessous, vous pouvez voir le programme du jour, avec le bouton y aller qui à la même fonctionnalité que <strong>Naviguer</strong>. La flèche <strong>v</strong>  vous permet d’afficher les commentaires (la zone est modifiable)</ul>
+</details>
+
+<details>
+  <summary><strong>Budget</strong></summary>
+
+  <ul>Cette page vous permet de visualiser le budget et les dépenses du roadTrip. Les dépenses sont calculés automatiquement selon le prix renseigné pour les hébergement, activité ou autre. La page vous affiche les prix par catégorie et vous montre visuelemtent le total payé et ce qu'il reste à payer. Vous avez aussi la possibilité d'ajouter des dépenses autre que celle des hébergement ou des activités.</ul>
 </details>
 
 <details>
