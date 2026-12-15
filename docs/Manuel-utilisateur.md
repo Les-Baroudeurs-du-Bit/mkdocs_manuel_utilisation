@@ -24,8 +24,8 @@ Cliquez sur une rubrique ci-dessous pour la déplier.
 
     Une fois enregistré, vous pouvez le modifier ou le supprimer. Si vous cliquez sur votre road trip, la page affiche les jours du voyage avec les étapes et l’hébergement liés à chaque jour.
 
-    ![Page Mes road trips](img/roadTrip_vide.png){ .img-pc width="500" }
-    ![Page Mes road trips](img/roadTrip_vide_mobile.png){ .img-mobile width="250" }
+    ![Page Mes road trips](img/roadTrip.png){ .img-pc width="500" }
+    ![Page Mes road trips](img/roadTrip_mobile.png){ .img-mobile width="250" }
 
     ??? volet "Page étapes de la journée"
 
