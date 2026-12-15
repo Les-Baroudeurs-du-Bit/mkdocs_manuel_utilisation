@@ -90,7 +90,8 @@
   background: linear-gradient(100deg, #B51621 0%, #8B0E17 100%);
   box-shadow: 0 2px 6px rgb(139 14 23 / 30%);
   color: #fff;
-  font-size: 0.8em;
+  font-size: 0.9em;
+  font-weight: 600;
   -webkit-box-decoration-break: clone;
   box-decoration-break: clone;
 }
@@ -102,7 +103,8 @@
   border-radius: 0.45rem;
   background: #fff;
   color: #1b2433;
-  font-size: 0.8em;
+  font-size: 0.9em;
+  font-weight: 600;
   -webkit-box-decoration-break: clone;
   box-decoration-break: clone;
 }
@@ -122,4 +124,31 @@
   background-color: var(--md-accent-fg-color);
   -webkit-mask-image: var(--md-admonition-icon--info);
   mask-image: var(--md-admonition-icon--info);
+}
+
+/* ---------- Captures différentes selon l'appareil ----------
+   PC     : ![…](img/page.png){ .img-pc width="500" }
+   Mobile : ![…](img/page_mobile.png){ .img-mobile width="250" }
+   (écrire les deux lignes à la suite, sans ligne vide entre elles)
+   Écran de 768 px ou moins = affichage « téléphone ». */
+
+.md-typeset .img-mobile,
+.md-typeset a.glightbox:has(> img.img-mobile) {
+  display: none;
+}
+
+@media (max-width: 768px) {
+  .md-typeset .img-pc,
+  .md-typeset a.glightbox:has(> img.img-pc) {
+    display: none;
+  }
+
+  .md-typeset img.img-mobile {
+    display: block;
+    margin: 1rem auto;
+  }
+
+  .md-typeset a.glightbox:has(> img.img-mobile) {
+    display: block;
+  }
 }
