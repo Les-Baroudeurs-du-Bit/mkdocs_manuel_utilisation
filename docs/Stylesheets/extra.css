@@ -90,8 +90,7 @@
   background: linear-gradient(100deg, #B51621 0%, #8B0E17 100%);
   box-shadow: 0 2px 6px rgb(139 14 23 / 30%);
   color: #fff;
-  font-size: 0.9em;
-  font-weight: 600;
+  font-size: 0.8em;
   -webkit-box-decoration-break: clone;
   box-decoration-break: clone;
 }
@@ -103,8 +102,7 @@
   border-radius: 0.45rem;
   background: #fff;
   color: #1b2433;
-  font-size: 0.9em;
-  font-weight: 600;
+  font-size: 0.8em;
   -webkit-box-decoration-break: clone;
   box-decoration-break: clone;
 }
