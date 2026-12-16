@@ -24,6 +24,7 @@ extra_css:
 nav:
   - Accueil: index.md
   - Manuel utilisateur : Manuel-utilisateur.md
+  - Manuel JeremIA : Manuel-JeremIA.md
 
 markdown_extensions:
   - md_in_html
