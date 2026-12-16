@@ -102,3 +102,4 @@ Cliquez sur une rubrique ci-dessous pour la déplier.
     - ajouter une photo
     - changer votre pseudo, votre email et votre mot de passe
     - supprimer votre compte utilisateur si vous ne le souhaitez plus
+  
